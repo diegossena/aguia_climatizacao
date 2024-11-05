@@ -1,9 +1,14 @@
+import Link from 'next/link'
 import styled from 'styled-components'
+import * as S from '.'
 export * from '.'
 
 export const Header = styled.header`
-  position: sticky;
-  top: 0;
+  display: contents;
+  @media (min-width: ${S.desktop_size}) {
+    position: sticky;
+    top: 0;
+  }
 `
 export const HeaderContainer = styled.div`
   width: 80%;
@@ -37,18 +42,67 @@ export const HeaderTop = styled.div`
     }
   }
 `
-export const HeaderNav = styled.div`
+interface IHeaderNav {
+  'data-ontop': boolean
+}
+export const HeaderNav = styled.div<IHeaderNav>`
   display: flex;
   align-items: center;
-
+  background-color: #fff;
   transition: .4s ease;
-  height: 138px;
+  font-size: 14px;
   padding: 0 10%;
-  @media (max-width: 980px) {
-    height: 80px;
+  
+  height: 80px;
+  &[data-ontop="false"] {
+    height: 57px;
   }
-
-  & > * {
-    height: 100%;
+  
+  position: sticky;
+  top: 0;
+  justify-content: space-between;
+  @media (min-width: ${S.desktop_size}) {
+    position: static;
+    height: 101px;
+    justify-content: center;
+  }
+`
+export const LogoLink = styled(Link)`
+  height: 100%;
+  flex-shrink: 0;
+  margin-right: 10%;
+`
+export const DesktopLinks = styled.div`
+  display: none;
+  gap: 22px;
+  @media (min-width: ${S.desktop_size}) {
+    display: flex;
+  }
+  a {
+    transition: .4s ease;
+    color: rgba(0, 0, 0, 0.6);
+  }
+  a:hover {
+    opacity: 0.7;
+  }
+  a[aria-current="true"] {
+    color: #1a2451;
+  }
+`
+export const MobileMenu = styled(S.IconButton)`
+  font-size: 45px;
+  @media (min-width: ${S.desktop_size}) {
+    display: none;
+  }
+`
+export const MobileLink = styled(Link)`
+  border-bottom: 1px solid rgba(0, 0, 0, .03);
+  color: #666;
+  padding: 10px 5%;
+  display: block;
+  transition: .4s ease;
+  &:hover {
+    background-color: rgba(0, 0, 0, .03);
+    opacity: .7;
   }
 `

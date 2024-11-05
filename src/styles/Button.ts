@@ -178,8 +178,8 @@ export const IconButton = styled(BaseButton) <IIconButton>`
 
   padding: 5px;
   font-size: 1.125rem;
-  height: 32px;
-  width: 32px;
+  min-height: 32px;
+  min-width: 32px;
   &[data-size="medium"] {
     padding: 6px;
     margin: 6px;
