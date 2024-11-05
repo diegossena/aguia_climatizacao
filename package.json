@@ -4,7 +4,7 @@
   "main": "index.js",
   "scripts": {
     "start": "next start",
-    "dev": "next dev"
+    "dev": "next dev -p"
   },
   "author": "",
   "license": "ISC",

@@ -21,5 +21,11 @@ export default createGlobalStyle`
     text-decoration: unset;
   }
   ul { list-style-type: none; }
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    height: auto;
+    width: auto;
+  }
   *[hidden] { display: none; }
 `
