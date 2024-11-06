@@ -3,7 +3,7 @@ import * as S from '.'
 export * from '.'
 
 export const Hr = styled.hr`
-  background-color: #1a2451;
+  background-color: #545454;
   height: 35.8px;
 `
 
@@ -108,14 +108,14 @@ export const Section1Left = styled.div`
 export const Section1Right = styled.div`
   flex: 1;
   background-color: #f7f7f7;
-  padding: 6rem;
+  padding: 5rem;
   h1 {
     font-size: 42px;
     margin-bottom: 3rem;
-    color: #1a2451;
+    color: #545454;
   }
   h2 {
-    padding-bottom: 1rem;
+    margin-bottom: 1rem;
   }
   p {
     line-height: 1.8em;

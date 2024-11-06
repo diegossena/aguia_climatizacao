@@ -11,6 +11,53 @@ import Fade from 'components/Fade'
 declare global {
   interface Window { }
 }
+// consts
+const links = [
+  {
+    name: 'Página Inicial',
+    href: '/',
+  },
+  {
+    name: 'Manutenção',
+    href: '/manutencao',
+  },
+  {
+    name: 'Limpeza de ar condicionado',
+    href: '/limpeza-de-ar-condicionado',
+  },
+  {
+    name: 'Instalação',
+    href: '/instalacao',
+  },
+  {
+    name: 'PMOC',
+    href: '/pmoc',
+  },
+]
+const contact_mail = {
+  href: 'mailto:refrigeracaocuritiba2004@gmail.com',
+  content: 'refrigeracaocuritiba2004@gmail.com'
+}
+const contact_phone = {
+  href: 'tel:+554132587414',
+  content: '+55 (71) 3258-7414',
+}
+const contact_whatsapp = {
+  href: 'https://wa.me/5541991777789',
+  content: '+55 (41) 9.9177-7789',
+}
+const contact_address = {
+  href: 'https://maps.app.goo.gl/JVwxjffYxpZGuQqh7',
+  content: 'Rua Francisco Castellano, 120 - Jardim das Americas - Curitiba - PR'
+}
+const contact_instagram = {
+  href: '',
+  content: '',
+}
+const contact_linkedin = {
+  href: '',
+  content: '',
+}
 // component
 const App: NextPage<AppProps> = ({ Component, pageProps }) => {
   const router = useRouter()
@@ -26,29 +73,6 @@ const App: NextPage<AppProps> = ({ Component, pageProps }) => {
       window.removeEventListener('scroll', onscroll)
     }
   }, [])
-  // memos
-  const links = React.useMemo(() => [
-    {
-      name: 'Página Inicial',
-      href: '/',
-    },
-    {
-      name: 'Manutenção',
-      href: '/manutencao',
-    },
-    {
-      name: 'Limpeza de ar condicionado',
-      href: '/limpeza-de-ar-condicionado',
-    },
-    {
-      name: 'Instalação',
-      href: '/instalacao',
-    },
-    {
-      name: 'PMOC',
-      href: '/pmoc',
-    },
-  ], [])
   // callbacks
   const menu_open = React.useCallback(() => setShowMenu(true), [])
   const menu_close = React.useCallback(() => setShowMenu(false), [])
@@ -57,13 +81,13 @@ const App: NextPage<AppProps> = ({ Component, pageProps }) => {
     <>
       <S.Header>
         <S.HeaderTop>
-          <Link href="tel:+557100000000">
+          <Link href={contact_phone.href}>
             <I.FaPhone />
-            (00) 9.0000-0000
+            {contact_phone.content}
           </Link>
-          <Link href="mailto:mail@smtp.com.br">
+          <Link href={contact_mail.href}>
             <I.IoMdMail />
-            mail@smtp.com.br
+            {contact_mail.content}
           </Link>
           <span>
             <Link
@@ -103,6 +127,51 @@ const App: NextPage<AppProps> = ({ Component, pageProps }) => {
         </S.HeaderNav>
       </S.Header>
       <Component {...pageProps} />
+      <S.Footer>
+        <S.FooterContact>
+          <ul>
+            <li>
+              <Link href={contact_phone.href}>
+                <I.FaPhone />
+                {contact_phone.content}
+              </Link>
+            </li>
+            <li>
+              <Link href={contact_address.href}>
+                <I.FaLocationArrow />
+                {contact_address.content}
+              </Link>
+            </li>
+            <li>
+              <Link href={contact_mail.href}>
+                <I.IoMdMail />
+                {contact_mail.content}
+              </Link>
+            </li>
+          </ul>
+          <ul>
+            <li>
+              <Link href={contact_whatsapp.href}>
+                <I.FaWhatsapp />
+                {contact_whatsapp.content}
+              </Link>
+            </li>
+            <li>
+              <Link href={contact_instagram.href}>
+                <I.FaInstagram />
+                {contact_instagram.content}
+              </Link>
+            </li>
+            <li>
+              <Link href={contact_linkedin.href}>
+                <I.IoMdMail />
+                {contact_linkedin.content}
+              </Link>
+            </li>
+          </ul>
+        </S.FooterContact>
+        <S.Copyright>Copyright © 2024 AGUIA CLIMATIZACAO LTDA.</S.Copyright>
+      </S.Footer>
       <Fade show={showMenu} close={menu_close}>
         <S.Modal data-drawer="right">
           <S.ModalHeader>
