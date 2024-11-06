@@ -131,23 +131,6 @@ const App: NextPage<AppProps> = ({ Component, pageProps }) => {
         <S.FooterContact>
           <ul>
             <li>
-              <Link href={contact_phone.href} rel="nofollow" target="_blank">
-                <I.FaPhone /> {contact_phone.content}
-              </Link>
-            </li>
-            <li>
-              <Link href={contact_address.href} rel="nofollow" target="_blank">
-                <I.FaLocationArrow /> {contact_address.content}
-              </Link>
-            </li>
-            <li>
-              <Link href={contact_mail.href} rel="nofollow" target="_blank">
-                <I.IoMdMail /> {contact_mail.content}
-              </Link>
-            </li>
-          </ul>
-          <ul>
-            <li>
               <Link href={contact_whatsapp.href} rel="nofollow" target="_blank">
                 <I.FaWhatsapp /> {contact_whatsapp.content}
               </Link>
@@ -160,6 +143,23 @@ const App: NextPage<AppProps> = ({ Component, pageProps }) => {
             <li>
               <Link href={contact_facebook.href} rel="nofollow" target="_blank">
                 <I.FaFacebookF /> {contact_facebook.content}
+              </Link>
+            </li>
+          </ul>
+          <ul>
+            <li>
+              <Link href={contact_phone.href} rel="nofollow" target="_blank">
+                <I.FaPhone /> {contact_phone.content}
+              </Link>
+            </li>
+            <li>
+              <Link href={contact_address.href} rel="nofollow" target="_blank">
+                <I.FaLocationArrow /> {contact_address.content}
+              </Link>
+            </li>
+            <li>
+              <Link href={contact_mail.href} rel="nofollow" target="_blank">
+                <I.IoMdMail /> {contact_mail.content}
               </Link>
             </li>
           </ul>
