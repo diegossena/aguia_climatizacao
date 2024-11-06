@@ -51,12 +51,12 @@ const contact_address = {
   content: 'Rua Francisco Castellano, 120 - Jardim das Americas - Curitiba - PR'
 }
 const contact_instagram = {
-  href: '',
-  content: '',
+  href: 'https://www.instagram.com/',
+  content: 'Instagram',
 }
-const contact_linkedin = {
-  href: '',
-  content: '',
+const contact_facebook = {
+  href: 'https://www.facebook.com/',
+  content: 'Facebook',
 }
 // component
 const App: NextPage<AppProps> = ({ Component, pageProps }) => {
@@ -131,35 +131,35 @@ const App: NextPage<AppProps> = ({ Component, pageProps }) => {
         <S.FooterContact>
           <ul>
             <li>
-              <Link href={contact_phone.href}>
+              <Link href={contact_phone.href} rel="nofollow" target="_blank">
                 <I.FaPhone /> {contact_phone.content}
               </Link>
             </li>
             <li>
-              <Link href={contact_address.href}>
+              <Link href={contact_address.href} rel="nofollow" target="_blank">
                 <I.FaLocationArrow /> {contact_address.content}
               </Link>
             </li>
             <li>
-              <Link href={contact_mail.href}>
+              <Link href={contact_mail.href} rel="nofollow" target="_blank">
                 <I.IoMdMail /> {contact_mail.content}
               </Link>
             </li>
           </ul>
           <ul>
             <li>
-              <Link href={contact_whatsapp.href}>
+              <Link href={contact_whatsapp.href} rel="nofollow" target="_blank">
                 <I.FaWhatsapp /> {contact_whatsapp.content}
               </Link>
             </li>
             <li>
-              <Link href={contact_instagram.href}>
+              <Link href={contact_instagram.href} rel="nofollow" target="_blank">
                 <I.FaInstagram /> {contact_instagram.content}
               </Link>
             </li>
             <li>
-              <Link href={contact_linkedin.href}>
-                <I.IoMdMail /> {contact_linkedin.content}
+              <Link href={contact_facebook.href} rel="nofollow" target="_blank">
+                <I.FaFacebookF /> {contact_facebook.content}
               </Link>
             </li>
           </ul>
