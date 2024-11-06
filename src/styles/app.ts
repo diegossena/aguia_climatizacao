@@ -119,7 +119,6 @@ export const Footer = styled.footer`
 export const FooterContact = styled.div`
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   color: rgb(238, 238, 238);
   font-size: 1em;
   padding: 40px 0px;
@@ -135,6 +134,9 @@ export const FooterContact = styled.div`
     &:hover {
       text-decoration: underline;
     }
+  }
+  @media (min-width: ${S.desktop_size}) {
+    justify-content: center;
   }
 `
 export const Copyright = styled.div`
