@@ -2,12 +2,17 @@ import styled from 'styled-components'
 import * as S from '.'
 export * from '.'
 
+export const Hr = styled.hr`
+  background-color: #1a2451;
+  height: 35.8px;
+`
+
 export const Section0 = styled.div`
   display: flex;
   flex-direction: column;
   @media (min-width: ${S.desktop_size}) {
     flex-direction: row;
-    max-height: calc(100vh - 138.8px - 2.5rem);
+    min-height: calc(100vh - 138.8px - 35.8px);
   }
 `
 export const Section0Left = styled.div`
@@ -81,5 +86,56 @@ export const Section0RightItemInfo = styled.div`
 `
 
 export const Section1 = styled.section`
-
+  display: flex;
+  flex-direction: column;
+  background-color: #cacaca;
+  @media (min-width: ${S.desktop_size}) {
+    align-items: center;
+    flex-direction: row;
+  }
+`
+export const Section1Left = styled.div`
+  height: 60vh;
+  text-align: center;
+  img {
+    background-size: contain;
+  }
+  @media (min-width: ${S.desktop_size}) {
+    height: 100%;
+    width: 33.3333%;
+  }
+`
+export const Section1Right = styled.div`
+  flex: 1;
+  background-color: #f7f7f7;
+  padding: 6rem;
+  h1 {
+    font-size: 42px;
+    margin-bottom: 3rem;
+    color: #1a2451;
+  }
+  h2 {
+    padding-bottom: 1rem;
+  }
+  p {
+    line-height: 1.8em;
+    margin-bottom: 1rem;
+  }
+  p:last-child {
+    margin-bottom: 0;
+  }
+  h2, p {
+    font-size: 15px;
+  }
+`
+export const Section1RightColumns = styled.div`
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  @media (min-width: ${S.desktop_size}) {
+    flex-direction: row;
+  }
+`
+export const Section1RightColumn = styled.div`
+  
 `

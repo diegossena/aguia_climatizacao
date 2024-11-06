@@ -42,8 +42,26 @@ const Landpage: NextPage = () => {
           </S.Section0RightItem>
         </S.Section0Right>
       </S.Section0>
+      <S.Hr />
       <S.Section1>
-
+        <S.Section1Left>
+          <img src="/section-1-climatizacao.jpg" width="933px" height="1400px" />
+        </S.Section1Left>
+        <S.Section1Right>
+          <h1>CLIMATIZAÇÃO DE ALTA QUALIDADE</h1>
+          <S.Section1RightColumns>
+            <S.Section1RightColumn>
+              <h2>Porque a Climagel merece ser a sua empresa de ar condicionado?</h2>
+              <p>Quem busca por uma empresa de ar condicionado deseja conforto e segurança para seu negócio ou residência, sem prejudicar o meio ambiente. É por isso que a empresa contratada deve estar de acordo com os rígidos padrões regulamentares do setor.</p>
+              <p>A Climagel, além de estar atenta ao atendimento de todas as exigências, tem outra preocupação, que é seu maior diferencial: zelar pela transparência e o contato personalizado com os clientes.</p>
+              <p>Trabalhamos com equipamentos dos tipos: split, teto, cassete, dutado, chiller e fan-coil em todos os modelos e capacidades.</p>
+            </S.Section1RightColumn>
+            <S.Section1RightColumn>
+              <h2>Infraestrutura para ar condicionado</h2>
+              <p>Além de realizar instalação, manutenção e limpeza, a Climagel é a empresa de ar condicionado que, deixa a infraestrutura de instalação pronta para o momento conveniente. Se você está construindo ou reformando e quer deixar sua casa ou negócio prontos para receber os equipamentos e sistemas de ar condicionado, conte conosco.</p>
+            </S.Section1RightColumn>
+          </S.Section1RightColumns>
+        </S.Section1Right>
       </S.Section1>
     </article>
   )

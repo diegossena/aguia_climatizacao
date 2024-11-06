@@ -6,9 +6,11 @@ export * from '.'
 export const Header = styled.header`
   display: contents;
   @media (min-width: ${S.desktop_size}) {
+    display: block;
     position: sticky;
     top: 0;
   }
+  box-shadow: 0 0 7px rgba(0, 0, 0, 0.1);
 `
 export const HeaderContainer = styled.div`
   width: 80%;
