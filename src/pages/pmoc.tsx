@@ -1,7 +1,7 @@
 import { NextPage } from 'next'
 const PMOCPage: NextPage = () => {
   return (
-    <article>
+    <article style={{ height: '100vh' }}>
       <h1>Em Progresso...</h1>
     </article>
   )
