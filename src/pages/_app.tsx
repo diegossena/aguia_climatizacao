@@ -132,40 +132,34 @@ const App: NextPage<AppProps> = ({ Component, pageProps }) => {
           <ul>
             <li>
               <Link href={contact_phone.href}>
-                <I.FaPhone />
-                {contact_phone.content}
+                <I.FaPhone /> {contact_phone.content}
               </Link>
             </li>
             <li>
               <Link href={contact_address.href}>
-                <I.FaLocationArrow />
-                {contact_address.content}
+                <I.FaLocationArrow /> {contact_address.content}
               </Link>
             </li>
             <li>
               <Link href={contact_mail.href}>
-                <I.IoMdMail />
-                {contact_mail.content}
+                <I.IoMdMail /> {contact_mail.content}
               </Link>
             </li>
           </ul>
           <ul>
             <li>
               <Link href={contact_whatsapp.href}>
-                <I.FaWhatsapp />
-                {contact_whatsapp.content}
+                <I.FaWhatsapp /> {contact_whatsapp.content}
               </Link>
             </li>
             <li>
               <Link href={contact_instagram.href}>
-                <I.FaInstagram />
-                {contact_instagram.content}
+                <I.FaInstagram /> {contact_instagram.content}
               </Link>
             </li>
             <li>
               <Link href={contact_linkedin.href}>
-                <I.IoMdMail />
-                {contact_linkedin.content}
+                <I.IoMdMail /> {contact_linkedin.content}
               </Link>
             </li>
           </ul>
