@@ -15,48 +15,48 @@ declare global {
 const links = [
   {
     name: 'Página Inicial',
-    href: '/',
+    href: '/'
   },
   {
     name: 'Manutenção',
-    href: '/manutencao',
+    href: '/manutencao'
   },
   {
     name: 'Limpeza de ar condicionado',
-    href: '/limpeza-de-ar-condicionado',
+    href: '/limpeza-de-ar-condicionado'
   },
   {
     name: 'Instalação',
-    href: '/instalacao',
+    href: '/instalacao'
   },
   {
     name: 'PMOC',
-    href: '/pmoc',
+    href: '/pmoc'
   },
 ]
 const contact_mail = {
-  href: 'mailto:refrigeracaocuritiba2004@gmail.com',
-  content: 'refrigeracaocuritiba2004@gmail.com'
+  href: 'mailto:rafael.araujo@grupojrb.com.br',
+  content: 'rafael.araujo@grupojrb.com.br'
 }
 const contact_phone = {
-  href: 'tel:+554132587414',
-  content: '+55 (71) 3258-7414',
+  href: 'tel:+550000000000',
+  content: '+55 (00) 0000-0000'
 }
 const contact_whatsapp = {
-  href: 'https://wa.me/5541991777789',
-  content: '+55 (41) 9.9177-7789',
+  href: 'https://wa.me/5500000000000',
+  content: '+55 (00) 9.0000-0000'
 }
 const contact_address = {
-  href: 'https://maps.app.goo.gl/JVwxjffYxpZGuQqh7',
-  content: 'Rua Francisco Castellano, 120 - Jardim das Americas - Curitiba - PR'
+  href: 'https://maps.app.goo.gl/HtZGxsBAZd7tshz4A',
+  content: 'Rua Ibicaraí, 120 - Centro - Lauro de Freitas - BA'
 }
 const contact_instagram = {
   href: 'https://www.instagram.com/',
-  content: 'Instagram',
+  content: 'Instagram'
 }
 const contact_facebook = {
   href: 'https://www.facebook.com/',
-  content: 'Facebook',
+  content: 'Facebook'
 }
 // component
 const App: NextPage<AppProps> = ({ Component, pageProps }) => {
@@ -164,7 +164,7 @@ const App: NextPage<AppProps> = ({ Component, pageProps }) => {
             </li>
           </ul>
         </S.FooterContact>
-        <S.Copyright>Copyright © 2024 AGUIA CLIMATIZACAO LTDA.</S.Copyright>
+        <S.Copyright>Copyright © 2024 AGUIA CLIMATIZACAO LTDA</S.Copyright>
       </S.Footer>
       <Fade show={showMenu} close={menu_close}>
         <S.Modal data-drawer="right">

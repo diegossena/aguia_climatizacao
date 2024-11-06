@@ -1,4 +1,5 @@
 import styled from 'styled-components'
+export * from './Article'
 export * from './Button'
 export * from './Modal'
 
